@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Saood Qureshi | Portfolio</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom JS for smooth navbar hide-on-scroll -->
+    <script>
+        let lastScroll = 0;
+        window.addEventListener("scroll", () => {
+            const nav = document.querySelector("nav");
+            const currentScroll = window.pageYOffset;
+
+            if (currentScroll > lastScroll) {
+                nav.style.transform = "translateY(-100%)";
+            } else {
+                nav.style.transform = "translateY(0)";
+            }
+            lastScroll = currentScroll;
+        });
+    </script>
+
+</head>
+<body class="bg-white font-sans">
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 left-0 w-full bg-blue-900 bg-opacity-90 text-white flex justify-center gap-10 py-4 shadow-lg transition-transform duration-500 z-50">
+        <a href="#Home" class="text-lg font-semibold hover:text-blue-300">HOME</a>
+        <a href="#About" class="text-lg font-semibold hover:text-blue-300">ABOUT ME</a>
+        <a href="#Skills" class="text-lg font-semibold hover:text-blue-300">SKILLS</a>
+        <a href="#Contact" class="text-lg font-semibold hover:text-blue-300">CONTACT</a>
+    </nav>
+
+    <!-- HEADER NAME -->
+    <h1 class="text-4xl font-extrabold mt-28 text-blue-800 tracking-wide">MUHAMMAD SAOOD QURESHI</h1>
+
+    <!-- HOME SECTION -->
+    <section id="Home" class="flex flex-col md:flex-row items-center justify-center mt-10 px-6 md:px-20 gap-10">
+
+        <!-- IMAGE -->
+        <img src="saood.jpg" alt="profile" class="w-72 h-80 object-cover rounded-2xl border-4 border-blue-500 shadow-xl" />
+
+        <!-- INTRO BOX -->
+        <div class="bg-blue-400 bg-opacity-40 p-6 w-80 md:w-96 rounded-2xl border-4 border-blue-900 text-center shadow-md">
+            <ul class="space-y-3 text-lg font-medium">
+                <li>B.Tech CSE Student @ CGC University, Mohali</li>
+                <li>Aspiring Computer Scientist & Tech Enthusiast</li>
+                <li>Lifelong Learner | Problem Solver | Team Player</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- SOCIAL LINKS -->
+    <div class="flex justify-center gap-6 mt-6 text-lg font-semibold">
+        <a href="https://www.linkedin.com/" class="text-blue-700 hover:underline">LinkedIn</a>
+        <a href="https://github.com/" class="text-gray-800 hover:underline">GitHub</a>
+        <a href="https://x.com" class="text-black hover:underline">X</a>
+        <a href="Resume.pdf" class="text-green-700 hover:underline">Download Resume</a>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <section id="About" class="mt-20 px-6 md:px-32 text-center">
+        <h2 class="text-3xl font-bold text-blue-900 mb-6">ABOUT ME</h2>
+
+        <div class="flex flex-col md:flex-row justify-center items-center gap-10">
+            <img src="saood21.png" class="w-60 rounded-xl shadow-lg" />
+
+            <p class="max-w-xl text-lg leading-relaxed">
+                Hello! I'm Saood Qureshi, a passionate tech learner currently mastering Python and stepping into the world of computer science.
+                I'm eager to grow, innovate, and build solutions that make an impact.
+            </p>
+        </div>
+
+        <!-- ICONS -->
+        <div class="flex justify-center gap-16 mt-10 text-center">
+            <div>
+                <img src="psicon..png" class="w-16 mx-auto" />
+                <p class="font-semibold">Problem Solver</p>
+            </div>
+            <div>
+                <img src="graduation.png" class="w-16 mx-auto" />
+                <p class="font-semibold">Graduation</p>
+            </div>
+            <div>
+                <img src="learn.png" class="w-16 mx-auto" />
+                <p class="font-semibold">Learning</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="Skills" class="mt-24 px-6 text-center">
+        <h2 class="text-3xl font-bold text-blue-900 mb-8">EXPERIENCE & SKILLS</h2>
+
+        <div class="flex justify-center gap-16 text-center">
+            <div>
+                <img src="htmllogobg.png" class="w-20 mx-auto" />
+                <p class="font-semibold mt-2">HTML</p>
+            </div>
+            <div>
+                <img src="csslogobg.png" class="w-20 mx-auto" />
+                <p class="font-semibold mt-2">CSS</p>
+            </div>
+            <div>
+                <img src="canvalogobg.png" class="w-20 mx-auto" />
+                <p class="font-semibold mt-2">CANVA</p>
+            </div>
+        </div>
+
+        <h3 class="text-2xl mt-10 font-semibold">Certificates</h3>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="Contact" class="mt-24 px-6 md:px-40 text-center">
+        <h2 class="text-3xl font-bold text-blue-900 mb-6">CONTACT ME</h2>
+
+        <form action="https://httpbin.org/get" method="get" class="bg-gray-100 p-8 rounded-2xl shadow-lg">
+            <div class="grid md:grid-cols-2 gap-6">
+                <div>
+                    <label class="font-semibold">Your Name</label>
+                    <input type="text" name="yourname" required class="w-full p-3 mt-2 border rounded-lg" placeholder="Enter your name" />
+                </div>
+
+                <div>
+                    <label class="font-semibold">Your Email</label>
+                    <input type="email" name="youremail" required class="w-full p-3 mt-2 border rounded-lg" placeholder="Enter your email" />
+                </div>
+            </div>
+
+            <label class="font-semibold block mt-6">Message</label>
+            <textarea name="message" rows="5" class="w-full p-3 mt-2 border rounded-lg" placeholder="Write your message..."></textarea>
+
+            <div class="flex justify-center gap-6 mt-6">
+                <button type="submit" class="bg-blue-700 text-white px-6 py-2 rounded-lg hover:bg-blue-800">Send</button>
+                <button type="reset" class="bg-gray-500 text-white px-6 py-2 rounded-lg hover:bg-gray-600">Reset</button>
+            </div>
+        </form>
+    </section>
+
+    <footer class="mt-20 py-6 text-center text-lg font-semibold text-gray-700">
+        © 2025 <strong>Muhammad Saood Qureshi</strong>
+    </footer>
+
+</body>
+</html>
